@@ -1,0 +1,136 @@
+﻿<!-- Font Awesome -->
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+    html, body {
+        margin: 0;
+        height: 100%;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .image-wrapper {
+        position: relative;
+        width: 100%;
+        height: 70%;
+    }
+
+        .image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .image-wrapper::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.55);
+        }
+
+    .overlay-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: #fff;
+        z-index: 2;
+    }
+
+        .overlay-text h1 {
+            font-size: 58px;
+            margin: 0;
+            letter-spacing: 3px;
+        }
+
+        .overlay-text h3 {
+            font-size: 22px;
+            margin-top: 15px;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .overlay-text i {
+            margin-right: 10px;
+            color: #f5c16c;
+        }
+
+    .contact {
+        margin-top: 30px;
+        font-size: 16px;
+        opacity: 0.95;
+    }
+
+        .contact a {
+            color: #f5c16c;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+            .contact a:hover {
+                text-decoration: underline;
+            }
+
+            @@media (max-width: 768px) {
+    .overlay-text h1 {
+        font-size: 34px;
+        letter-spacing: 2px;
+    }
+
+    .overlay-text h3 {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    .contact {
+        font-size: 14px;
+        margin-top: 20px;
+    }
+
+    .overlay-text i {
+        margin-right: 6px;
+    }
+}
+
+@@media (max-width: 480px) {
+    .overlay-text h1 {
+        font-size: 28px;
+    }
+
+    .overlay-text h3 {
+        font-size: 14px;
+    }
+
+    .contact {
+        font-size: 13px;
+    }
+}
+
+
+</style>
+
+<div class="image-wrapper">
+    <img src="~/img/Screenshot_2.png" />
+
+    <div class="overlay-text">
+        <h1>
+            <i class="fa-solid fa-door-open"></i>
+            COMING SOON 🚀
+        </h1>
+
+        <h3>
+            <i class="fa-solid fa-circle-info"></i>
+            Our website is currently under construction
+        </h3>
+
+        <div class="contact">
+            <i class="fa-solid fa-envelope"></i>
+            For contact:
+            <a href="mailto:info@212mydoors.com.tr">
+                info@212mydoors.com.tr
+            </a>
+        </div>
+    </div>
+</div>
